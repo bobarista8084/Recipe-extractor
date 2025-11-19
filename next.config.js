@@ -1,1 +1,1 @@
-module.exports = { experimental: { appDir: true } }
+const nextConfig = { reactStrictMode: true }; module.exports = nextConfig;
